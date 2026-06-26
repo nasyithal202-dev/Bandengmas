@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bandeng Presto — Khas Kendal | Kualitas Terbaik untuk Keluarga</title>
+  <meta name="description" content="Bandeng Presto Premium khas Semarang. Diolah dari ikan bandeng segar pilihan, tanpa duri, cita rasa autentik, dan kualitas terjaga untuk keluarga Indonesia." />
+  <meta name="keywords" content="bandeng presto, bandeng presto semarang, bandeng presto premium, oleh-oleh semarang, ikan bandeng tanpa duri" />
+  <meta name="author" content="Bandeng Presto Premium" />
+
+  <!-- Open Graph / Social Share -->
+  <meta property="og:title" content="Bandeng Presto Premium — Khas Semarang" />
+  <meta property="og:description" content="Nikmati cita rasa autentik bandeng presto premium dengan kualitas terbaik untuk keluarga Indonesia." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-image.jpg" />
+
+  <link rel="icon" href="assets/favicon.png" type="image/png" />
+
+  <!-- Google Fonts: Fraunces (display) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Stylesheet utama -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =================================================================
+       NAVBAR
+       Sticky, transparan di hero, solid saat scroll. Hamburger di mobile.
+  ================================================================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#home" class="nav-logo">BANDENG<span>MAS.</span></a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#lokasi">Lokasi</a></li>
+      </ul>
+
+      <a href="#contact" class="nav-cta">Pesan Sekarang</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- =================================================================
+       HERO SECTION — Fullscreen video background
+       Ganti src video/poster di bawah dengan footage sinematik produk asli.
+  ================================================================== -->
+  <header class="hero" id="home">
+    <video class="hero-video" autoplay muted loop playsinline poster="assets/hero-poster.jpg">
+      <!-- TODO: ganti dengan file video sinematik produk (mp4, max ~10-15MB, durasi 10-20s loop) -->
+      <source src="headerbg.mp4" type="video/mp4" />
+    </video>
+    <!-- Fallback image jika video gagal dimuat -->
+    <img src="https://images.unsplash.com/photo-1626508035297-0cd25fb86a01?w=1600&q=80" alt="Bandeng Presto Premium" class="hero-fallback-img" style="display:none;" />
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <span class="hero-eyebrow">Sejak Resep Keluarga · Khas Kendal</span>
+      <h1>Bandeng Presto Premium <em>Khas KENDAL</em></h1>
+      <p class="hero-sub">Nikmati cita rasa autentik dengan kualitas terbaik untuk keluarga Indonesia.</p>
+      <div class="hero-cta-group">
+        <a href="#menu" class="btn btn-primary"><i class="fa-solid fa-utensils"></i> Lihat Menu</a>
+        <a href="#contact" class="btn btn-outline"><i class="fa-brands fa-whatsapp"></i> Hubungi Kami</a>
+      </div>
+    </div>
+
+    <div class="scroll-hint"><span></span></div>
+  </header>
+
+  <!-- =================================================================
+       MENU SECTION
+       6 produk bandeng presto, hover overlay menampilkan deskripsi + CTA.
+       Ganti gambar/nama/harga/deskripsi sesuai produk asli.
+  ================================================================== -->
+  <section id="menu">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Produk Unggulan</span>
+        <h2 class="section-title">Pilihan <em>Menu</em> Kami</h2>
+        <p class="section-sub">Setiap bandeng presto diolah dengan resep turun-temurun, melalui proses presto khusus hingga duri lunak sempurna dan bumbu meresap hingga ke dalam.</p>
+      </div>
+
+      <div class="menu-grid">
+
+        <!-- Card Produk 1 -->
+        <div class="menu-card reveal">
+          <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&q=80" alt="Bandeng Presto Original" loading="lazy" />
+          <div class="menu-card-base">
+            <span class="price">Rp 45.000</span>
+            <h3>Bandeng Presto Original</h3>
+          </div>
+          <div class="menu-card-overlay">
+            <span class="eyebrow">Best Seller</span>
+            <h3>Bandeng Presto Original</h3>
+            <p>Cita rasa klasik dengan bumbu rempah pilihan, gurih dan lembut hingga ke tulang.</p>
+            <span class="price-tag">Rp 45.000-100.000</span>
+            <a href="https://wa.me/6281234567890?text=Halo%2C%20saya%20ingin%20memesan%20Bandeng%20Presto%20Original" target="_blank" class="btn-order"><i class="fa-brands fa-whatsapp"></i> Pesan Sekarang</a>
+          </div>
+        </div>
+
+        <!-- Card Produk 2 -->
+        <div class="menu-card reveal reveal-delay-1">
+          <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=600&q=80" alt="Bandeng Presto Pedas" loading="lazy" />
+          <div class="menu-card-base">
+            <span class="price">Rp 50.000</span>
+            <h3>Otak Otak Bandeng</h3>
+          </div>
+          <div class="menu-card-overlay">
+            <span class="eyebrow">Favorit Pelanggan</span>
+            <h3>Otak Otak Bandeng</h3>
+            <p>Sentuhan cabai rawit pilihan memberi sensasi pedas yang nikmat di setiap gigitan.</p>
+            <span class="price-tag">Rp 50.000</span>
+            <a href="https://wa.me/6281234567890?text=Halo%2C%20saya%20ingin%20memesan%20Bandeng%20Presto%20Pedas" target="_blank" class="btn-order"><i class="fa-brands fa-whatsapp"></i> Pesan Sekarang</a>
+          </div>
+        </div>
+
+        <!-- Card Produk 3 -->
+        <div class="menu-card reveal reveal-delay-2">
+          <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=600&q=80" alt="Bandeng Presto Bumbu Bali" loading="lazy" />
+          <div class="menu-card-base">
+            <span class="price">Rp 52.000</span>
+            <h3>Bandeng Pepes</h3>
+          </div>
+          <div class="menu-card-overlay">
+            <span class="eyebrow">Edisi Spesial</span>
+            <h3>Bandeng Presto Bumbu Bali</h3>
+            <p>Perpaduan bumbu khas Bali yang kaya rempah, manis, dan sedikit pedas yang menggoda.</p>
+            <span class="price-tag">Rp 52.000</span>
+            <a href="https://wa.me/6281234567890?text=Halo%2C%20saya%20ingin%20memesan%20Bandeng%20Presto%20Bumbu%20Bali" target="_blank" class="btn-order"><i class="fa-brands fa-whatsapp"></i> Pesan Sekarang</a>
+          </div>
+        </div>
+
+        <!-- Card Produk 4 -->
+        <div class="menu-card reveal">
+          <img src="https://images.unsplash.com/photo-1559847844-d721426d6edc?w=600&q=80" alt="Bandeng Presto Asap" loading="lazy" />
+          <div class="menu-card-base">
+            <span class="price">Rp 55.000</span>
+            <h3>Bandeng Presto duri lunak</h3>
+          </div>
+          <div class="menu-card-overlay">
+            <span class="eyebrow">Cita Rasa Unik</span>
+            <h3>Bandeng Presto Asap</h3>
+            <p>Diasapi dengan kayu pilihan, menghasilkan aroma smoky yang khas dan menggugah selera.</p>
+            <span class="price-tag">Rp 55.000</span>
+            <a href="https://wa.me/6281234567890?text=Halo%2C%20saya%20ingin%20memesan%20Bandeng%20Presto%20Asap" target="_blank" class="btn-order"><i class="fa-brands fa-whatsapp"></i> Pesan Sekarang</a>
+          </div>
+        </div>
+
+        <!-- Card Produk 5 -->
+        <div class="menu-card reveal reveal-delay-1">
+          <img src="https://images.unsplash.com/photo-1611171711912-9b5d2da50dc1?w=600&q=80" alt="Bandeng Presto Kremes" loading="lazy" />
+          <div class="menu-card-base">
+            <span class="price">Rp 58.000</span>
+            <h3>Bandeng Presto Kremes</h3>
+          </div>
+          <div class="menu-card-overlay">
+            <span class="eyebrow">Renyah & Gurih</span>
+            <h3>Bandeng Presto Kremes</h3>
+            <p>Dilengkapi taburan kremes renyah di atasnya, perpaduan tekstur lembut dan crispy.</p>
+            <span class="price-tag">Rp 58.000</span>
+            <a href="https://wa.me/6281234567890?text=Halo%2C%20saya%20ingin%20memesan%20Bandeng%20Presto%20Kremes" target="_blank" class="btn-order"><i class="fa-brands fa-whatsapp"></i> Pesan Sekarang</a>
+          </div>
+        </div>
+
+        <!-- Card Produk 6 -->
+        <div class="menu-card reveal reveal-delay-2">
+          <img src="https://images.unsplash.com/photo-1623653387945-2fd25214f8fc?w=600&q=80" alt="Bandeng Presto Paket Keluarga" loading="lazy" />
+          <div class="menu-card-base">
+            <span class="price">Rp 180.000</span>
+            <h3>Bandeng Pepes tanpa duri</h3>
+          </div>
+          <div class="menu-card-overlay">
+            <span class="eyebrow">Paling Hemat</span>
+            <h3>Paket Keluarga</h3>
+            <p>Isi 4 ekor bandeng presto pilihan, cocok untuk acara keluarga dan oleh-oleh.</p>
+            <span class="price-tag">Rp 180.000</span>
+            <a href="https://wa.me/6281234567890?text=Halo%2C%20saya%20ingin%20memesan%20Paket%20Keluarga%20Bandeng%20Presto" target="_blank" class="btn-order"><i class="fa-brands fa-whatsapp"></i> Pesan Sekarang</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="scale-divider" aria-hidden="true"></div>
+
+  <!-- =================================================================
+       ABOUT US SECTION
+       Kiri: foto pemilik. Kanan: sejarah, tujuan, nilai perusahaan.
+  ================================================================== -->
+  <section id="about" class="bg-black">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-img-wrap reveal">
+          <!-- TODO: ganti dengan foto asli pemilik / dapur produksi -->
+          <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600&q=80" alt="Pemilik Bandeng Presto Premium" />
+          <div class="about-img-badge">
+            <strong>20+</strong>
+            <span>Tahun Berkarya</span>
+          </div>
+        </div>
+
+        <div class="about-text reveal reveal-delay-1">
+          <span class="eyebrow">Tentang Kami</span>
+          <h2 class="section-title">Warisan Resep, <em>Kualitas Tanpa Kompromi</em></h2>
+          <p>Bandeng Presto Premium berawal dari dapur rumahan di Kendal, diwariskan dari resep keluarga yang telah dijaga keasliannya selama bertahun-tahun. Apa yang dulunya hanya hidangan untuk acara keluarga, kini berkembang menjadi usaha yang dipercaya oleh ribuan pelanggan di seluruh Indonesia.</p>
+          <p>Kami berkomitmen memilih bandeng segar pilihan dari nelayan lokal, mengolahnya dengan proses presto yang tepat agar duri melunak sempurna, dan membumbui dengan rempah asli tanpa bahan pengawet berlebihan.</p>
+
+          <div class="about-values">
+            <div class="value-chip">Bahan Segar Pilihan</div>
+            <div class="value-chip">Tanpa Pengawet Berlebih</div>
+            <div class="value-chip">Higienis & Terstandar</div>
+            <div class="value-chip">Cita Rasa Autentik</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ---------- VISI & MISI ---------- -->
+      <div class="vm-wrap">
+        <div class="vm-card-visi reveal">
+          <span class="eyebrow">Visi Kami</span>
+          <p>“Menjadi pelopor kuliner bandeng presto berkualitas yang dikenal luas oleh masyarakat Indonesia.”</p>
+        </div>
+
+        <div class="misi-list reveal reveal-delay-1">
+          <div class="misi-item">
+            <span class="misi-num">01</span>
+            <div>
+              <h4>Produk Berkualitas Tinggi</h4>
+              <p>Menyediakan bandeng presto dengan standar kualitas terbaik di setiap kemasan.</p>
+            </div>
+          </div>
+          <div class="misi-item">
+            <span class="misi-num">02</span>
+            <div>
+              <h4>Kepuasan Pelanggan</h4>
+              <p>Mengutamakan pelayanan dan pengalaman terbaik bagi setiap pelanggan kami.</p>
+            </div>
+          </div>
+          <div class="misi-item">
+            <span class="misi-num">03</span>
+            <div>
+              <h4>Cita Rasa Khas & Autentik</h4>
+              <p>Menjaga keaslian resep dan rasa turun-temurun di setiap produk yang kami buat.</p>
+            </div>
+          </div>
+          <div class="misi-item">
+            <span class="misi-num">04</span>
+            <div>
+              <h4>Inovasi Berkelanjutan</h4>
+              <p>Terus mengembangkan varian dan kualitas produk sesuai kebutuhan pelanggan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="scale-divider on-black flip" aria-hidden="true"></div>
+
+  <!-- =================================================================
+       GALLERY SECTION
+       Masonry-style grid, zoom on hover, klik untuk lightbox.
+  ================================================================== -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Galeri</span>
+        <h2 class="section-title">Di Balik <em>Setiap Sajian</em></h2>
+        <p class="section-sub">Sekilas proses produksi, suasana dapur, dan produk kami — dari bahan segar hingga siap dinikmati keluarga Anda.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item wide tall reveal">
+          <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&q=80" alt="Proses produksi bandeng presto" loading="lazy" />
+        </div>
+        <div class="gallery-item reveal">
+          <img src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=600&q=80" alt="Bandeng presto siap saji" loading="lazy" />
+        </div>
+        <div class="gallery-item reveal">
+          <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e?w=600&q=80" alt="Suasana dapur produksi" loading="lazy" />
+        </div>
+        <div class="gallery-item tall reveal">
+          <img src="https://images.unsplash.com/photo-1607330289024-1535c6b4e1c1?w=600&q=80" alt="Bahan baku ikan segar" loading="lazy" />
+        </div>
+        <div class="gallery-item wide reveal">
+          <img src="https://images.unsplash.com/photo-1623653387945-2fd25214f8fc?w=800&q=80" alt="Etalase produk bandeng presto" loading="lazy" />
+        </div>
+        <div class="gallery-item reveal">
+          <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=600&q=80" alt="Bandeng presto pedas" loading="lazy" />
+        </div>
+        <div class="gallery-item reveal">
+          <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=600&q=80" alt="Bandeng presto bumbu Bali" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Tutup galeri">&times;</button>
+    <img src="" alt="" id="lightboxImg" />
+  </div>
+
+  <div class="scale-divider" aria-hidden="true"></div>
+
+  <!-- =================================================================
+       CONTACT SECTION
+  ================================================================== -->
+  <section id="contact" class="bg-black">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Hubungi Kami</span>
+        <h2 class="section-title">Mari <em>Berkomunikasi</em></h2>
+        <p class="section-sub">Ada pertanyaan tentang produk atau ingin memesan dalam jumlah besar? Tim kami siap membantu Anda.</p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Info kontak -->
+        <div class="contact-info reveal">
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <div>
+              <h4>WhatsApp</h4>
+              <a href="https://wa.me/6281234567890" target="_blank">+62 812-3456-7890</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:halo@bandengprestopremium.id">halo@bandengprestopremium.id</a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <h4>Alamat Usaha</h4>
+              <p>Jl. Pandanaran No. 88, Semarang Tengah, Jawa Tengah 50134</p>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <h4>Jam Operasional</h4>
+              <p>Senin – Sabtu, 08.00 – 20.00 WIB</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form kontak -->
+        <div class="contact-form reveal reveal-delay-1">
+          <h3>Kirim Pesan</h3>
+          <p class="form-sub">Isi formulir berikut, tim kami akan segera membalas pesan Anda.</p>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">Nama Lengkap</label>
+              <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="nama@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Pesan</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tulis pesan atau pertanyaan Anda..." required></textarea>
+            </div>
+            <button type="submit" class="form-submit">Kirim Pesan</button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="scale-divider on-black flip" aria-hidden="true"></div>
+
+  <!-- =================================================================
+       LOKASI SECTION
+  ================================================================== -->
+  <section id="lokasi">
+    <div class="container">
+      <div class="lokasi-grid">
+
+        <div class="map-wrap reveal">
+          <!-- TODO: ganti src embed Google Maps dengan lokasi usaha asli -->
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.5!2d110.4203!3d-6.9667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e708bd9d2cf531d%3A0x1d4b6e1234567890!2sSemarang%2C+Jawa+Tengah!5e0!3m2!1sid!2sid!4v1700000000000"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Lokasi Bandeng Presto Bandeng Mas">
+          </iframe>
+        </div>
+
+        <div class="lokasi-info reveal reveal-delay-1">
+          <span class="eyebrow">Lokasi Kami</span>
+          <h2 class="section-title">Kunjungi <em>Toko Kami</em></h2>
+          <p class="section-sub" style="margin-bottom: 36px;">Berlokasi strategis di pusat kota kendal, mudah dijangkau dan harga bersahabat.</p>
+
+          <div class="info-row">
+            <span class="dot"></span>
+            <div>
+              <h4>Alamat Lengkap</h4>
+              <p>Jl.Al Hidayah Bandengan, Kecamatan Kendal, Kendal, Jawa Tengah 50134, Indonesia</p>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <span class="dot"></span>
+            <div>
+              <h4>Petunjuk Lokasi</h4>
+              <p>5 menit dari Alun Alun Kendal.</p>
+            </div>
+          </div>
+
+          <div class="info-row">
+            <span class="dot"></span>
+            <div>
+              <h4>Harga Terjangkau</h4>
+              <p>Tersedia banyak varian harga.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================
+       FLOATING WHATSAPP BUTTON
+  ================================================================== -->
+  <a
+    href="https://wa.me/6281234567890?text=Halo%2C%20saya%20tertarik%20dengan%20produk%20Bandeng%20Presto%20Premium"
+    target="_blank"
+    class="wa-float"
+    aria-label="Hubungi kami via WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- =================================================================
+       FOOTER
+  ================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-col">
+          <div class="footer-logo">Bandeng<span>Presto.</span></div>
+          <p>Bandeng presto BandengMas khas Kendal, diolah dari bahan segar pilihan dengan resep autentik turun-temurun untuk keluarga Indonesia.</p>
+        </div>
+
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#lokasi">Lokasi</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Kontak</h5>
+          <ul>
+            <li><a href="https://wa.me/6281234567890" target="_blank">+62 812-3456-7890</a></li>
+            <li><a href="mailto:halo@bandengprestopremium.id">halo@bandengprestopremium.id</a></li>
+            <li><a href="#lokasi">Jl. Pandanaran No. 88, Semarang</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Social Media</h5>
+          <div class="footer-social">
+            <a href="#" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" target="_blank" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="#" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>Copyright &copy; 2026 Bandeng Mas. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script utama -->
+  <script src="script.js"></script>
+</body>
+</html>
